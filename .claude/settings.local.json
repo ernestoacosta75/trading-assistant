@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__github__search_users",
+      "mcp__github__search_repositories",
+      "Bash(python -c ' *)",
+      "mcp__github__get_file_contents"
+    ]
+  }
+}
